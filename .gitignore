@@ -1,0 +1,4 @@
+prebuilt/Image.gz
+prebuilt/dtbo.img
+prebuilt/dtb/*.dtb
+__pycache__/
